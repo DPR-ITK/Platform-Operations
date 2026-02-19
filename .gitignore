@@ -4,25 +4,19 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Logs
+# Logs / outputs
 *.log
+Output/
+Reports/
 
-# PowerShell / tooling artifacts
+# Temporary / backups
 *.tmp
 *.bak
 *.old
 
-# Reports / exports (optional - remove if you WANT these in git)
-Reports/
-Output/
-
-# Secrets - never commit these
+# Secrets / cert private keys - DO NOT COMMIT
 *.pfx
 *.p12
 *.pem
 *.key
-*.cer
-*.crt
-*.ovpn
-*.kubeconfig
 secrets*.json
