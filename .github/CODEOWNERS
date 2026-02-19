@@ -1,0 +1,14 @@
+# Default owner (change to your GitHub username or team)
+* @YOUR-GITHUB-USERNAME
+
+# Area owners (replace with real usernames or GitHub teams)
+HealthChecks/ @YOUR-GITHUB-USERNAME
+PatchCompliance/ @YOUR-GITHUB-USERNAME
+Identity/ @YOUR-GITHUB-USERNAME
+ActiveDirectory/ @YOUR-GITHUB-USERNAME
+PKI/ @YOUR-GITHUB-USERNAME
+Recovery/ @YOUR-GITHUB-USERNAME
+Automation/ @YOUR-GITHUB-USERNAME
+IncidentPlaybooks/ @YOUR-GITHUB-USERNAME
+Documentation/ @YOUR-GITHUB-USERNAME
+Architecture/ @YOUR-GITHUB-USERNAME
