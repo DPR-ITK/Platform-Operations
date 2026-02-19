@@ -1,0 +1,28 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# PowerShell / tooling artifacts
+*.tmp
+*.bak
+*.old
+
+# Reports / exports (optional - remove if you WANT these in git)
+Reports/
+Output/
+
+# Secrets - never commit these
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.crt
+*.ovpn
+*.kubeconfig
+secrets*.json
